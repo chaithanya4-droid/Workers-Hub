@@ -1,19 +1,19 @@
-# 🏗️ WorkersHub
+#  WorkersHub
 
 WorkersHub is a web platform that connects **Builders** and **Workers**.  
 Builders can post job opportunities, and workers can browse and apply for work.
 
 ---
 
-## 🚀 Features
+##  Features
 
-### 👷 Worker
+### Worker
 - Browse available jobs
 - Apply for jobs
 - View completed work
 - Maintain a personal profile
 
-### 🏗️ Builder
+###  Builder
 - Post new job listings
 - View applicants
 - Accept / Reject workers
@@ -21,13 +21,13 @@ Builders can post job opportunities, and workers can browse and apply for work.
 
 ---
 
-## 🔐 Authentication
+## Authentication
 - Secure login & signup using JWT
 - Role-based access (Worker / Builder)
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Backend:** Node.js, Express.js  
 - **Frontend:** EJS, CSS, Bootstrap  
